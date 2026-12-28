@@ -56,6 +56,7 @@ To train for a fixed number of steps: `uv run python scripts/train_lunar_lander.
 |---|---|
 | `scripts/train_lunar_lander.py` | The full training, in one file |
 | `results/progress.csv` | The score at each test point |
+| `results/lunar_lander_player.zip` | The trained player |
 | `results/*.gif` | One landing before and one after the training |
 
 ## Credits
